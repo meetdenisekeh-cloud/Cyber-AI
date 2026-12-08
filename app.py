@@ -1,6 +1,6 @@
 # ============================================
-# MESSAGEGUARD AI
-# INTELLIGENT SMS SPAM DETECTION SYSTEM
+# CYBER AI
+# SMART SMS SPAM DETECTION SYSTEM
 # Streamlit Application
 # ============================================
 
@@ -17,8 +17,8 @@ import streamlit as st
 # ============================================
 
 st.set_page_config(
-    page_title="MessageGuard AI",
-    page_icon="🛡️",
+    page_title="Cyber AI",
+    page_icon="⏰",
     layout="centered"
 )
 
@@ -213,7 +213,7 @@ def prepare_message(message):
 
 sample_messages = {
     "Spam example": (
-        "Congratulations! You have won a £1,000 prize. "
+        "Congratulations! You have won a €100,000 prize. "
         "Call now to claim your reward!"
     ),
 
@@ -233,17 +233,17 @@ sample_messages = {
 # 11. APPLICATION HEADER
 # ============================================
 
-st.title("🛡️ MessageGuard AI")
+st.title("⏰ Cyber AI")
 
 st.subheader(
-    "Intelligent SMS Spam Detection System"
+    "Smart SMS Spam Detection System"
 )
 
 st.write(
     """
-    MessageGuard AI uses Natural Language Processing
-    and Machine Learning to identify potentially
-    unwanted or suspicious SMS messages.
+    Cyber AI uses Natural Language Processing
+    and Machine Learning to identify
+    unwanted or suspicious SMS messages using past recordes.
     """
 )
 
@@ -284,7 +284,7 @@ st.caption(
 )
 
 analyze_button = st.button(
-    "🔍 Analyze Message",
+    "🧠 Analyze Message",
     type="primary",
     use_container_width=True
 )
@@ -339,7 +339,7 @@ if analyze_button:
             else:
 
                 st.success(
-                    "✅ HAM — Likely Legitimate Message"
+                    "Dont Panic this Likely Legitimate Message"
                 )
 
                 st.write(
@@ -398,14 +398,14 @@ if analyze_button:
                 """
                 **Important safety notice**
 
-                This application provides a machine-learning
-                prediction, not a guarantee.
+                This application provides an AI model
+                and can be wrong.
 
                 A message classified as HAM may still be
                 fraudulent, and a message classified as SPAM
                 may sometimes be legitimate.
 
-                MessageGuard AI does not open links, verify
+                Cyber AI does not open links, verify
                 website reputation, or guarantee that a
                 message is safe.
                 """
